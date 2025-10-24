@@ -20,7 +20,7 @@ app.post("/send-consultation", upload.single("prescription"), async (req, res) =
       service: "gmail",
       auth: {
         user: "tech@websitydigital.com", // your email
-        pass: "YOUR_APP_PASSWORD"        // Gmail App Password
+        pass: "udjs pspq wjbs vxmf"        // Gmail App Password
       },
     });
 
